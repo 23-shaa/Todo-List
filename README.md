@@ -39,7 +39,7 @@ todo-list/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/23-shaa/Todo-List
    ```
 
 2. Open the project folder.
@@ -69,7 +69,7 @@ The objective of this project is to understand and apply JavaScript DOM manipula
 
 **SANKARAN G**
 
-- GitHub: [Your GitHub Profile](https://github.com/23-shaa)
+- GitHub: [23-shaa](https://github.com/23-shaa)
 
 ---
 
